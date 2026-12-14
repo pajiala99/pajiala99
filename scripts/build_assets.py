@@ -21,7 +21,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 USER = "pajiala99"
-HACKATHONS = 3  # BIOS 2026 (first place), Smart India Hackathon, Homingo
+HACKATHONS = 4  # BIOS 2026 (first place), Smart India Hackathon, Homingo, Tech4Bharat
 SKIP_REPOS = {USER}  # the profile repo itself
 SKIP_LANGS = {"TeX", "Makefile", "Jupyter Notebook"}
 OUT = Path(__file__).resolve().parent.parent / "assets"
@@ -147,15 +147,15 @@ def fetch_stats(token):
 
 def stats_svg(t, s):
     tiles = [("1st", "place, BIOS 2026", "with SafeTrail"),
-             (str(HACKATHONS), "hackathons", "BIOS · SIH · Homingo"),
+             (str(HACKATHONS), "hackathons", "BIOS · SIH · Homingo · T4B"),
              (str(s["repos"]), "public projects", "on this profile")]
     # Tiles are placed with plain x/y, never a transform: in Safari a CSS animation
     # can replace an SVG transform attribute and stack every tile at 0,0.
     tile_svg = "".join(
         f'<g class="tile" style="animation-delay:{i * 0.12:.2f}s">'
-        f'<text class="big" x="{40 + i * 170}" y="98">{v}</text>'
-        f'<text class="lab" x="{40 + i * 170}" y="126">{a}</text>'
-        f'<text class="sub" x="{40 + i * 170}" y="146">{b}</text></g>'
+        f'<text class="big" x="{40 + i * 180}" y="98">{v}</text>'
+        f'<text class="lab" x="{40 + i * 180}" y="126">{a}</text>'
+        f'<text class="sub" x="{40 + i * 180}" y="146">{b}</text></g>'
         for i, (v, a, b) in enumerate(tiles))
 
     bar_x, bar_w, x, segs, legend = 580, 580, 0.0, [], []
@@ -455,6 +455,59 @@ def body_maryada(t):
     return "".join(out)
 
 
+def body_raseed(t):
+    """A signed printout checks Valid; one pen stroke turns 151360 into 161360; the next scan says Altered."""
+    D = 10
+    out = []
+    # the printout
+    out.append(f'<rect x="28" y="96" width="282" height="180" rx="10" fill="{t["node"]}" stroke="{t["line"]}" stroke-width="1.5"/>'
+               f'<text class="small" x="42" y="116">exchange receipt · signed on the phone</text>')
+    # a QR-like block (fixed pattern, not a real code)
+    cells = [(c, r) for r in range(9) for c in range(9)
+             if (r < 3 and c < 3) or (r < 3 and c > 5) or (r > 5 and c < 3) or (c * 7 + r * 5) % 3 == 0]
+    out.append("".join(f'<rect x="{42 + c * 9}" y="{130 + r * 9}" width="8" height="8" fill="{t["text"]}" fill-opacity=".85"/>' for c, r in cells))
+    figs = [("NET g", "16.496"), ("PURITY %", "75.00"), ("RATE Rs/g", "12483.73"), ("PAYOUT Rs", "151360")]
+    for k, (lab, val) in enumerate(figs):
+        y = 140 + 32 * k
+        out.append(f'<text class="small" x="136" y="{y}">{lab}</text>')
+        if lab.startswith("PAYOUT"):
+            out.append(f'<text x="214" y="{y + 1}" style="font:700 17px {MONO};fill:{t["text"]}">151360'
+                       + anim("opacity", [1, 1, 0, 0, 1, 1], [0, .46, .47, .96, .97, 1], D) + '</text>'
+                       + f'<text x="214" y="{y + 1}" style="font:700 17px {MONO};fill:{t["text"]}" opacity="0">161360'
+                       + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .46, .47, .96, .97, 1], D) + '</text>'
+                       # the pen stroke over the second digit
+                       + f'<line x1="225" y1="{y - 5}" x2="225" y2="{y + 1}" stroke="{t["s3"]}" stroke-width="2.4" stroke-linecap="round" opacity="0">'
+                       + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .44, .46, .96, .97, 1], D) + '</line>')
+        else:
+            out.append(f'<text x="214" y="{y + 1}" style="font:700 17px {MONO};fill:{t["text"]}">{val}</text>')
+    out.append(f'<text class="small" x="42" y="{258}" style="fill:{t["s3"]}" opacity="0">a pen stroke: 5 → 6'
+               + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .46, .48, .96, .97, 1], D) + '</text>')
+    # the scan line, twice: before and after the pen
+    for a, b in ((.08, .22), (.56, .70)):
+        out.append(f'<line x1="32" y1="100" x2="306" y2="100" stroke="{t["accent"]}" stroke-width="2" opacity="0">'
+                   + anim("opacity", [0, 0, .9, .9, 0, 0], [0, a, a + .01, b, b + .01, 1], D)
+                   + anim("y1", [100, 100, 272, 272], [0, a, b, 1], D) + anim("y2", [100, 100, 272, 272], [0, a, b, 1], D) + '</line>')
+    # the checker: each figure read from the paper with the same model, compared with the signed record
+    out.append('<text class="small" x="330" y="116">any phone checks the paper</text>')
+    for k, (lab, _) in enumerate(figs):
+        y = 130 + 26 * k
+        out.append(f'<rect x="330" y="{y}" width="242" height="22" rx="6" fill="{t["node"]}" stroke="{t["line"]}"/>'
+                   f'<text class="small" x="340" y="{y + 15}" style="fill:{t["text"]}">{lab.split()[0].lower()}</text>')
+        same = f'<text class="small" x="562" y="{y + 15}" text-anchor="end" style="fill:{t["ok"]}" opacity="0">same'
+        if lab.startswith("PAYOUT"):
+            out.append(same + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .22, .23, .42, .43, 1], D) + '</text>'
+                       + f'<text class="small" x="562" y="{y + 15}" text-anchor="end" style="fill:{t["bad"]}" opacity="0">161360 ≠ signed 151360'
+                       + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .70, .71, .94, .96, 1], D) + '</text>')
+        else:
+            out.append(same + anim("opacity", [0, 0, 1, 1, 0, 0, 1, 1, 0, 0], [0, .22, .23, .42, .43, .70, .71, .94, .96, 1], D) + '</text>')
+    # the verdict
+    for word, color, a, b in (("VALID", t["ok"], .22, .42), ("ALTERED", t["bad"], .71, .94)):
+        out.append(f'<g opacity="0">' + anim("opacity", [0, 0, 1, 1, 0, 0], [0, a, a + .02, b, b + .02, 1], D)
+                   + f'<rect x="330" y="240" width="242" height="34" rx="8" fill="{color}" fill-opacity=".12" stroke="{color}"/>'
+                   + f'<text x="451" y="262" text-anchor="middle" style="font:700 14px {MONO};fill:{color};letter-spacing:.1em">{word}</text></g>')
+    return "".join(out)
+
+
 def cards(t):
     food, g, h = body_foodbridge(t)
     return {
@@ -473,6 +526,9 @@ def cards(t):
         "maryada": card(t, "Maryada", "Every recovery call checked against the RBI's rules, live",
                         body_maryada(t), "two Prisma v3.0 streams · 31/31 breaches at 10 dB noise · 9 languages",
                         tag="Gnani Prisma · Timbre"),
+        "raseed": card(t, "Raseed", "A gold-exchange receipt nobody can quietly change",
+                       body_raseed(t), "1.6 MB model on the phone · ECDSA-signed · 0 missed pen edits in 450",
+                       tag="PyTorch · ONNX · ECDSA"),
         "timetable": card(t, "Timetable generator", "Classes are vertices, clashes are edges, slots are colours",
                           body_timetable(t), "example: 6 classes, 3 slots, 0 clashes · backtracking + annealing",
                           tag="Java · JavaFX"),

@@ -27,13 +27,13 @@
 | **Education** | B.E. Computer Engineering, Thapar Institute of Engineering & Technology, 2024–2028 |
 | **Based in** | Patiala, India |
 | **Works on** | Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails |
-| **Try it live** | [Sign-language recognition](https://pajiala99.github.io/#demo-isl), [cricket win probability](https://pajiala99.github.io/#demo-cricket) and an [RBI recovery-call monitor](https://pajiala99.github.io/maryada/): three of my projects, running in your browser |
+| **Try it live** | [Sign-language recognition](https://pajiala99.github.io/#demo-isl), [cricket win probability](https://pajiala99.github.io/#demo-cricket) and an [RBI recovery-call monitor](https://pajiala99.github.io/maryada/) run in your browser; [Raseed](https://raseed-dfym.onrender.com) (signed gold-exchange receipts) and [PRAMAAN](https://pramaan-bqv3.onrender.com) (job-scam checker) run on free servers that may take a minute to wake |
 | **Currently** | Open to software, data and ML internships |
 | **Reach me** | [Portfolio](https://pajiala99.github.io) · [LinkedIn](https://linkedin.com/in/hardik-pajiala) · [hardikpajiala@gmail.com](mailto:hardikpajiala@gmail.com) |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=4">
-  <img alt="At a glance: first place at BIOS 2026, three hackathons, public projects, and languages across my repos" src="assets/stats-light.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5">
+  <img alt="At a glance: first place at BIOS 2026, four hackathons, public projects, and languages across my repos" src="assets/stats-light.svg?v=5" width="100%">
 </picture>
 
 ## Results
@@ -42,7 +42,8 @@
 |---|---|
 | 🏆 **First place** | **BIOS 2026 hackathon**, Thapar Institute · built [SafeTrail](https://github.com/pajiala99/BIOS-SafeTrail) in a team of four with Aniket Raj, Khushi Dangi and Gaurvit Joshi, as the top contributor · [certificate](assets/certificate-bios-2026.jpg) |
 | 🧩 **Team entry** | **Smart India Hackathon**, problem statement SIH26003 (Ministry of DoNER) · built [Smriti](https://github.com/urgirlgeet/Smriti), a memory and care companion for elders with dementia |
-| 🤖 **Agents track** | **Homingo Hackathon** · built [PRAMAAN](https://github.com/pajiala99/pramaan), an AI agent that investigates recruitment scams |
+| 🤖 **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pramaan-bqv3.onrender.com) |
+| **Cleared round 1** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · building [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos for the prototype round · [live demo](https://raseed-dfym.onrender.com) |
 
 <details>
 <summary>🎖️ <b>View the first-place certificate</b></summary>
@@ -56,14 +57,17 @@ Each card replays the idea its project is built around. Click a card to open the
 
 <p align="center">
   <a href="https://github.com/pajiala99/BIOS-SafeTrail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-safetrail-dark.svg?v=4"><img alt="SafeTrail: SOS calls are saved on the phone while there is no signal, then delivered to the responder when signal returns" src="assets/card-safetrail-light.svg?v=4" width="49%"></picture></a>
+  <a href="https://github.com/pajiala99/raseed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-raseed-dark.svg?v=1"><img alt="Raseed: a signed gold-exchange printout checks Valid; one pen stroke turns the payout 151360 into 161360, and the next scan reads the paper and says Altered" src="assets/card-raseed-light.svg?v=1" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/pajiala99/cricket-winprob-lakehouse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cricket-dark.svg?v=5"><img alt="Cricket lakehouse: rows flow from bronze to silver to gold, and a bad row is quarantined at the quality gate" src="assets/card-cricket-light.svg?v=5" width="49%"></picture></a>
-</p>
-<p align="center">
   <a href="https://github.com/pajiala99/project_SE3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foodbridge-dark.svg?v=4"><img alt="FoodBridge: greedy matching scores 2.40 on a 4 by 4 example, and the Hungarian algorithm scores 2.97 on the same scores" src="assets/card-foodbridge-light.svg?v=4" width="49%"></picture></a>
-  <a href="https://github.com/pajiala99/academic-timetable-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-timetable-dark.svg?v=4"><img alt="SlotWise, a timetable generator: classes are coloured like a graph, and each colour becomes a time slot with no clashes" src="assets/card-timetable-light.svg?v=4" width="49%"></picture></a>
 </p>
 <p align="center">
+  <a href="https://github.com/pajiala99/academic-timetable-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-timetable-dark.svg?v=4"><img alt="SlotWise, a timetable generator: classes are coloured like a graph, and each colour becomes a time slot with no clashes" src="assets/card-timetable-light.svg?v=4" width="49%"></picture></a>
   <a href="https://github.com/pajiala99/parchi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parchi-dark.svg?v=1"><img alt="Parchi: a bill travels from S3 through SQS, Lambda, Textract and DynamoDB to SNS; a duplicate delivery is skipped and failures would wait in a dead-letter queue" src="assets/card-parchi-light.svg?v=1" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/pajiala99/maryada"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-maryada-dark.svg?v=1"><img alt="Maryada: the agent's and the borrower's lines fill in as a call plays; a wrong amount and a threat turn red, and four RBI rules flip to broken while Timbre whispers the right amount to the agent" src="assets/card-maryada-light.svg?v=1" width="49%"></picture></a>
 </p>
 
@@ -115,6 +119,23 @@ A trail-safety app for treks and pilgrimages. I was the top contributor in a tea
 </details>
 
 <details>
+<summary><b>Raseed</b> · a gold-exchange receipt nobody can quietly change · Tech4Bharat 2026 · Team Lightfos</summary>
+<br>
+
+When a family sells old gold, the weight, purity, rate and cuts are usually only spoken across the counter. Raseed turns each exchange into an itemised receipt, read aloud in the family's language and signed by the jeweller's phone. If anyone changes a digit later, on paper or on the server, any phone can show it.
+
+- A small display reader (a convolutional CTC model trained in PyTorch, 1.6 MB at 8-bit, run with ONNX Runtime Web) reads the scale and the purity meter from photos, offline, on the counter phone. It reads the instruments, never the gold
+- Receipts are signed with ECDSA P-256 by a key the phone made and cannot export, numbered per phone and chained to the one before
+- The printout carries a QR code and the four key figures; any phone reads the paper with the same model and names the figure that changed
+- Read-aloud in seven Indian languages, OTP confirmation, an owner's dashboard of cuts against the posted policy, and a melt match against the melted bars
+- Measured, not just demoed: 99.8% exact on 3,600 held-out synthetic displays; on printouts, no missed pen edit and no false alarm in 450 simulated checks; purity and karat right on all 39 real XRF report photos it was tried on. Real shop-scale photos are still to come
+- 258 tests and CI
+
+`PyTorch` `ONNX Runtime Web` `WebCrypto (ECDSA)` `FastAPI` `SQLite` `PWA` · [**Repository →**](https://github.com/pajiala99/raseed) · [**Live demo →**](https://raseed-dfym.onrender.com)
+
+</details>
+
+<details>
 <summary><b>Maryada</b> · when a borrower complains, the lender already has the proof · Gnani.ai Great Indian AI Internship Challenge · with Khushi Dangi</summary>
 <br>
 
@@ -147,14 +168,15 @@ A memory and care companion for elders with dementia in North East India, built 
 </details>
 
 <details>
-<summary><b>PRAMAAN</b> · Homingo Hackathon, Agents track · an AI agent that checks job offers</summary>
+<summary><b>PRAMAAN</b> · Homingo Hack Days 2026, Agents track · Team Lightfos · an AI agent that checks job offers</summary>
 <br>
 
 - 🔎 Claude plans the investigation across 5 tools: red-flag rules, domain age, lookalike domains, careers pages and a web search for scam reports
 - ⚖️ The model never decides. Fixed rules over cited evidence give the verdict, and it never calls a scam on one source alone
-- 🧪 61 tests, including a prompt-injection test
+- 🧪 68 tests, including a prompt-injection test
+- Live web app (Starlette) that streams each step; the public demo runs offline mode, 3 of the 5 checks with no Claude calls
 
-`Python` `Claude API` `Tool use` `Streamlit` · [**Repository →**](https://github.com/pajiala99/pramaan)
+`Python` `Claude API` `Tool use` `Starlette` · [**Repository →**](https://github.com/pajiala99/pramaan) · [**Live app →**](https://pramaan-bqv3.onrender.com) · [**Pitch deck →**](https://github.com/pajiala99/pramaan/blob/main/docs/PRAMAAN-pitch.pdf)
 
 </details>
 
@@ -234,6 +256,7 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
   <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">

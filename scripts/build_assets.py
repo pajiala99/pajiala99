@@ -21,7 +21,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 USER = "pajiala99"
-HACKATHONS = 4  # BIOS 2026 (first place), Smart India Hackathon, Homingo, Tech4Bharat
+HACKATHONS = 4  # BIOS 2026 (first place), Smart India Hackathon, Homingo, Tech4Bharat (finalist, top 8)
 SKIP_REPOS = {USER}  # the profile repo itself
 SKIP_LANGS = {"TeX", "Makefile", "Jupyter Notebook"}
 OUT = Path(__file__).resolve().parent.parent / "assets"
@@ -147,7 +147,7 @@ def fetch_stats(token):
 
 def stats_svg(t, s):
     tiles = [("1st", "place, BIOS 2026", "with SafeTrail"),
-             (str(HACKATHONS), "hackathons", "BIOS · SIH · Homingo · T4B"),
+             (str(HACKATHONS), "hackathons", "won BIOS · T4B finalist"),
              (str(s["repos"]), "public projects", "on this profile")]
     # Tiles are placed with plain x/y, never a transform: in Safari a CSS animation
     # can replace an SVG transform attribute and stack every tile at 0,0.
@@ -508,6 +508,74 @@ def body_raseed(t):
     return "".join(out)
 
 
+def hand_pose(tilt=0, spread=1.0, dx=0, dy=0):
+    """21 MediaPipe-style hand keypoints (wrist + 4 per finger) of an open hand, tilted about the wrist."""
+    wx, wy = 150, 262
+    fingers = [(-58, 30, (22, 19, 15)), (-20, 60, (28, 21, 17)), (-5, 63, (31, 23, 18)),
+               (9, 59, (28, 21, 17)), (23, 52, (22, 17, 14))]
+    pts = [(wx + dx, wy + dy)]
+    for ang, base, segs in fingers:
+        a = math.radians(ang * spread + tilt)
+        x, y = wx + dx + base * math.sin(a), wy + dy - base * math.cos(a)
+        pts.append((x, y))
+        for L in segs:
+            x, y = x + L * math.sin(a), y - L * math.cos(a)
+            pts.append((x, y))
+    return pts
+
+
+HAND_EDGES = [(0, 1), (1, 2), (2, 3), (3, 4), (0, 5), (5, 6), (6, 7), (7, 8), (0, 9), (9, 10), (10, 11), (11, 12),
+              (0, 13), (13, 14), (14, 15), (15, 16), (0, 17), (17, 18), (18, 19), (19, 20), (5, 9), (9, 13), (13, 17)]
+
+
+def body_ishara(t):
+    """Hand keypoints move through a sign; 30 frames fill in; the Transformer's top three appear and the word is spoken."""
+    D = 9
+    # a flat hand moves forward and down, as in the sign for thank you
+    poses = [hand_pose(), hand_pose(), hand_pose(28, .85, 30, 4), hand_pose(28, .85, 30, 4), hand_pose(), hand_pose()]
+    times = [0, .08, .24, .36, .5, 1]
+    P = poses
+    out = [f'<rect x="28" y="88" width="250" height="196" rx="10" fill="{t["node"]}" stroke="{t["line"]}" stroke-width="1.5"/>',
+           '<text class="small" x="42" y="108">webcam → 21 keypoints per hand</text>']
+    for a, b in HAND_EDGES:
+        xs1 = [round(p[a][0], 1) for p in P]; ys1 = [round(p[a][1], 1) for p in P]
+        xs2 = [round(p[b][0], 1) for p in P]; ys2 = [round(p[b][1], 1) for p in P]
+        out.append(f'<line x1="{xs1[0]}" y1="{ys1[0]}" x2="{xs2[0]}" y2="{ys2[0]}" stroke="{t["s2"]}" stroke-width="2.2" stroke-linecap="round" opacity=".8">'
+                   + anim("x1", xs1, times, D) + anim("y1", ys1, times, D) + anim("x2", xs2, times, D) + anim("y2", ys2, times, D) + '</line>')
+    for i in range(21):
+        xs = [round(p[i][0], 1) for p in P]; ys = [round(p[i][1], 1) for p in P]
+        tip = i in (4, 8, 12, 16, 20)
+        out.append(f'<circle cx="{xs[0]}" cy="{ys[0]}" r="{3.6 if tip else 2.8}" fill="{t["accent"] if tip else t["text"]}">'
+                   + anim("cx", xs, times, D) + anim("cy", ys, times, D) + '</circle>')
+    # frames collected: 30 ticks fill in while the sign plays
+    out.append('<text class="small" x="300" y="108">30 frames → Transformer</text>')
+    for k in range(30):
+        x = 300 + k * 9
+        on = .02 + k * .015
+        out.append(f'<rect x="{x}" y="118" width="6" height="18" rx="2" fill="{t["track"]}"/>'
+                   f'<rect x="{x}" y="118" width="6" height="18" rx="2" fill="{t["s2"]}" opacity="0">'
+                   + anim("opacity", [0, 0, 1, 1, 0, 0], [0, on, on + .01, .95, .97, 1], D) + '</rect>')
+    # the top three words, as bars
+    top = [("thank you", .91), ("hello", .05), ("good morning", .02)]
+    for k, (word, p) in enumerate(top):
+        y = 156 + k * 30
+        w = round(150 * p, 1)
+        color = t["accent"] if k == 0 else t["muted"]
+        out.append(f'<text class="small" x="300" y="{y + 12}" style="fill:{t["text"] if k == 0 else t["muted"]}" opacity="0">{word}'
+                   + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .5, .52, .95, .97, 1], D) + '</text>'
+                   f'<rect x="400" y="{y + 2}" width="150" height="12" rx="6" fill="{t["track"]}" opacity="0">'
+                   + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .5, .52, .95, .97, 1], D) + '</rect>'
+                   f'<rect x="400" y="{y + 2}" width="0" height="12" rx="6" fill="{color}">'
+                   + anim("width", [0, 0, w, w, 0, 0], [0, .52, .62, .95, .97, 1], D) + '</rect>'
+                   f'<text class="small" x="572" y="{y + 12}" text-anchor="end" opacity="0">{p:.2f}'
+                   + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .62, .63, .95, .97, 1], D) + '</text>')
+    out.append(f'<g opacity="0">' + anim("opacity", [0, 0, 1, 1, 0, 0], [0, .66, .68, .95, .97, 1], D)
+               + f'<rect x="300" y="246" width="272" height="34" rx="8" fill="{t["accent"]}" fill-opacity=".12" stroke="{t["accent"]}"/>'
+               + f'<text x="436" y="268" text-anchor="middle" style="font:700 14px {MONO};fill:{t["accent"]};letter-spacing:.06em">SPOKEN: "THANK YOU"</text></g>')
+    out.append(f'<text class="small" x="153" y="278" text-anchor="middle">illustrative example</text>')
+    return "".join(out)
+
+
 def cards(t):
     food, g, h = body_foodbridge(t)
     return {
@@ -528,7 +596,10 @@ def cards(t):
                         tag="Gnani Prisma · Timbre"),
         "raseed": card(t, "Raseed", "A gold-exchange receipt nobody can quietly change",
                        body_raseed(t), "1.6 MB model on the phone · ECDSA-signed · 0 missed pen edits in 450",
-                       tag="PyTorch · ONNX · ECDSA"),
+                       pill="FINALIST · TECH4BHARAT"),
+        "ishara": card(t, "Ishara", "Indian Sign Language, from a webcam to a spoken word",
+                       body_ishara(t), "315 signs · 95.8% top-1 · the same model runs in your browser",
+                       tag="PyTorch · MediaPipe · ONNX"),
         "timetable": card(t, "Timetable generator", "Classes are vertices, clashes are edges, slots are colours",
                           body_timetable(t), "example: 6 classes, 3 slots, 0 clashes · backtracking + annealing",
                           tag="Java · JavaFX"),

@@ -40,13 +40,13 @@
 
 | Result | Event |
 |---|---|
-| 🏆 **First place** | **BIOS 2026 hackathon**, Thapar Institute · built [SafeTrail](https://github.com/pajiala99/BIOS-SafeTrail) in a team of four with Aniket Raj, Khushi Dangi and Gaurvit Joshi, as the top contributor · [certificate](assets/certificate-bios-2026.jpg) |
-| 🧩 **Team entry** | **Smart India Hackathon**, problem statement SIH26003 (Ministry of DoNER) · built [Smriti](https://github.com/urgirlgeet/Smriti), a memory and care companion for elders with dementia |
-| 🤖 **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pramaan-bqv3.onrender.com) |
-| **Cleared round 1** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · building [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos for the prototype round · [live demo](https://raseed-dfym.onrender.com) |
+| **First place** | **BIOS 2026 hackathon**, Thapar Institute · built [SafeTrail](https://github.com/pajiala99/BIOS-SafeTrail) in a team of four with Aniket Raj, Khushi Dangi and Gaurvit Joshi, as the top contributor · [certificate](assets/certificate-bios-2026.jpg) |
+| **Team entry** | **Smart India Hackathon**, problem statement SIH26003 (Ministry of DoNER) · built [Smriti](https://github.com/urgirlgeet/Smriti), a memory and care companion for elders with dementia |
+| **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pramaan-bqv3.onrender.com) |
+| **Finalist, top 8** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · built [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos; one of 8 teams in the final, on 27 Dec 2026 at Bangalore Palace · [live demo](https://raseed-dfym.onrender.com) |
 
 <details>
-<summary>🎖️ <b>View the first-place certificate</b></summary>
+<summary><b>View the first-place certificate</b></summary>
 <br>
 <img src="assets/certificate-bios-2026.jpg" alt="First place certificate for the winning project at BIOS 2026, presented to Hardik Pajiala" width="640">
 </details>
@@ -57,7 +57,7 @@ Each card replays the idea its project is built around. Click a card to open the
 
 <p align="center">
   <a href="https://github.com/pajiala99/BIOS-SafeTrail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-safetrail-dark.svg?v=4"><img alt="SafeTrail: SOS calls are saved on the phone while there is no signal, then delivered to the responder when signal returns" src="assets/card-safetrail-light.svg?v=4" width="49%"></picture></a>
-  <a href="https://github.com/pajiala99/raseed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-raseed-dark.svg?v=1"><img alt="Raseed: a signed gold-exchange printout checks Valid; one pen stroke turns the payout 151360 into 161360, and the next scan reads the paper and says Altered" src="assets/card-raseed-light.svg?v=1" width="49%"></picture></a>
+  <a href="https://github.com/pajiala99/raseed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-raseed-dark.svg?v=2"><img alt="Raseed: a signed gold-exchange printout checks Valid; one pen stroke turns the payout 151360 into 161360, and the next scan reads the paper and says Altered" src="assets/card-raseed-light.svg?v=2" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/pajiala99/cricket-winprob-lakehouse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cricket-dark.svg?v=5"><img alt="Cricket lakehouse: rows flow from bronze to silver to gold, and a bad row is quarantined at the quality gate" src="assets/card-cricket-light.svg?v=5" width="49%"></picture></a>
@@ -69,6 +69,7 @@ Each card replays the idea its project is built around. Click a card to open the
 </p>
 <p align="center">
   <a href="https://github.com/pajiala99/maryada"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-maryada-dark.svg?v=1"><img alt="Maryada: the agent's and the borrower's lines fill in as a call plays; a wrong amount and a threat turn red, and four RBI rules flip to broken while Timbre whispers the right amount to the agent" src="assets/card-maryada-light.svg?v=1" width="49%"></picture></a>
+  <a href="https://github.com/pajiala99/ishara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ishara-dark.svg?v=1"><img alt="Ishara: hand keypoints move through a sign, 30 frames fill in, and the Transformer's top word, thank you, is spoken aloud (an illustrative example)" src="assets/card-ishara-light.svg?v=1" width="49%"></picture></a>
 </p>
 
 ## How an SOS survives no signal
@@ -103,23 +104,23 @@ The server answers the moment an SOS arrives, and priority and grouping are plai
 ## All projects
 
 <details>
-<summary><b>SafeTrail</b> · 🏆 First place, BIOS 2026 · trail safety that works without signal</summary>
+<summary><b>SafeTrail</b> · First place, BIOS 2026 · trail safety that works without signal</summary>
 <br>
 
 A trail-safety app for treks and pilgrimages. I was the top contributor in a team of four.
 
-- 📍 Geofenced danger zones: entering one sets off an alarm, a spoken warning and a red frame
-- 📶 An SOS that is saved on the phone and sent when signal returns, with SMS as a fallback
-- 🗺️ A responder view with a live map, SOS grouped into incidents, and signed passes checked offline
-- 🛡️ The AI is never in the emergency path. It only writes and translates text, under a per-job budget, with a standard fallback
-- 📊 Benchmarked four builds: 82% fewer AI tokens per trip than a naive build
+- Geofenced danger zones: entering one sets off an alarm, a spoken warning and a red frame
+- An SOS that is saved on the phone and sent when signal returns, with SMS as a fallback
+- A responder view with a live map, SOS grouped into incidents, and signed passes checked offline
+- The AI is never in the emergency path. It only writes and translates text, under a per-job budget, with a standard fallback
+- Benchmarked four builds: 82% fewer AI tokens per trip than a naive build
 
 `FastAPI` `React` `TypeScript` `MapLibre` `Server-Sent Events` `pytest` · [**Repository →**](https://github.com/pajiala99/BIOS-SafeTrail) · [**Certificate →**](assets/certificate-bios-2026.jpg)
 
 </details>
 
 <details>
-<summary><b>Raseed</b> · a gold-exchange receipt nobody can quietly change · Tech4Bharat 2026 · Team Lightfos</summary>
+<summary><b>Raseed</b> · a gold-exchange receipt nobody can quietly change · Tech4Bharat 2026 finalist (top 8) · Team Lightfos</summary>
 <br>
 
 When a family sells old gold, the weight, purity, rate and cuts are usually only spoken across the counter. Raseed turns each exchange into an itemised receipt, read aloud in the family's language and signed by the jeweller's phone. If anyone changes a digit later, on paper or on the server, any phone can show it.
@@ -129,7 +130,7 @@ When a family sells old gold, the weight, purity, rate and cuts are usually only
 - The printout carries a QR code and the four key figures; any phone reads the paper with the same model and names the figure that changed
 - Read-aloud in seven Indian languages, OTP confirmation, an owner's dashboard of cuts against the posted policy, and a melt match against the melted bars
 - Measured, not just demoed: 99.8% exact on 3,600 held-out synthetic displays; on printouts, no missed pen edit and no false alarm in 450 simulated checks; purity and karat right on all 39 real XRF report photos it was tried on. Real shop-scale photos are still to come
-- 258 tests and CI
+- 260 tests and CI
 
 `PyTorch` `ONNX Runtime Web` `WebCrypto (ECDSA)` `FastAPI` `SQLite` `PWA` · [**Repository →**](https://github.com/pajiala99/raseed) · [**Live demo →**](https://raseed-dfym.onrender.com)
 
@@ -158,10 +159,10 @@ Checks every loan-recovery call against the RBI's recovery-conduct directions (i
 
 A memory and care companion for elders with dementia in North East India, built by our team for the Ministry of DoNER problem statement.
 
-- 🕰️ Elder screen: a large orientation clock, read-aloud, family voice messages and a one-tap SOS
-- 🥁 Culturally local games, like a Bihu rhythm game, with an Assamese folk-flute sound synthesised in the browser
-- 📈 Caregiver dashboard: engagement and sundowning charts, routine pace and a geofence map
-- 📱 Offline Flutter tablet build: a hearing screen, an adaptive memory game and a decline alert
+- Elder screen: a large orientation clock, read-aloud, family voice messages and a one-tap SOS
+- Culturally local games, like a Bihu rhythm game, with an Assamese folk-flute sound synthesised in the browser
+- Caregiver dashboard: engagement and sundowning charts, routine pace and a geofence map
+- Offline Flutter tablet build: a hearing screen, an adaptive memory game and a decline alert
 
 `React` `TypeScript` `Web Audio API` `Flutter` `SQLite` · [**Web app →**](https://github.com/urgirlgeet/Smriti) · [**Flutter app →**](https://github.com/khushidangi/Smriti)
 
@@ -171,9 +172,9 @@ A memory and care companion for elders with dementia in North East India, built 
 <summary><b>PRAMAAN</b> · Homingo Hack Days 2026, Agents track · Team Lightfos · an AI agent that checks job offers</summary>
 <br>
 
-- 🔎 Claude plans the investigation across 5 tools: red-flag rules, domain age, lookalike domains, careers pages and a web search for scam reports
-- ⚖️ The model never decides. Fixed rules over cited evidence give the verdict, and it never calls a scam on one source alone
-- 🧪 68 tests, including a prompt-injection test
+- Claude plans the investigation across 5 tools: red-flag rules, domain age, lookalike domains, careers pages and a web search for scam reports
+- The model never decides. Fixed rules over cited evidence give the verdict, and it never calls a scam on one source alone
+- 68 tests, including a prompt-injection test
 - Live web app (Starlette) that streams each step; the public demo runs offline mode, 3 of the 5 checks with no Claude calls
 
 `Python` `Claude API` `Tool use` `Starlette` · [**Repository →**](https://github.com/pajiala99/pramaan) · [**Live app →**](https://pramaan-bqv3.onrender.com) · [**Pitch deck →**](https://github.com/pajiala99/pramaan/blob/main/docs/PRAMAAN-pitch.pdf)
@@ -184,11 +185,11 @@ A memory and care companion for elders with dementia in North East India, built 
 <summary><b>Cricket Win-Probability Lakehouse</b> · 8,852 real matches, 2.03M balls</summary>
 <br>
 
-- 🏗️ A bronze/silver/gold Delta Lake lakehouse over 8,852 real T20 matches (2005–2026), rebuilt end to end in 3 minutes
-- 🔁 Exactly-once streaming ingestion and revision-safe MERGE upserts, guarded by 19 data-quality checks
-- 🎯 A Spark MLlib win-probability model: 0.844 AUC and 1.3 pp calibration error on unseen 2025–26 matches, scored live
-- 🎚️ A what-if demo in your browser: set overs left, wickets in hand and runs needed to see the real-data model's own prediction
-- 🔎 The demo exposed a feature collision; after the fix, chases exactly on the required rate are predicted to win 62% (they really win 64%), up from 53%
+- A bronze/silver/gold Delta Lake lakehouse over 8,852 real T20 matches (2005–2026), rebuilt end to end in 3 minutes
+- Exactly-once streaming ingestion and revision-safe MERGE upserts, guarded by 19 data-quality checks
+- A Spark MLlib win-probability model: 0.844 AUC and 1.3 pp calibration error on unseen 2025–26 matches, scored live
+- A what-if demo in your browser: set overs left, wickets in hand and runs needed to see the real-data model's own prediction
+- The demo exposed a feature collision; after the fix, chases exactly on the required rate are predicted to win 62% (they really win 64%), up from 53%
 
 `PySpark` `Delta Lake` `Structured Streaming` `Spark MLlib` `Airflow` · [**Repository →**](https://github.com/pajiala99/cricket-winprob-lakehouse) · [**Live demo →**](https://pajiala99.github.io/#demo-cricket)
 
@@ -198,8 +199,8 @@ A memory and care companion for elders with dementia in North East India, built 
 <summary><b>FoodBridge</b> · backend and matching engine</summary>
 <br>
 
-- 🔌 26 REST endpoints over a 10-table PostgreSQL/PostGIS schema, with JWT auth and state machines
-- 🧮 A FastAPI matcher that scores donor–shelter pairs and assigns them with the Hungarian algorithm
+- 26 REST endpoints over a 10-table PostgreSQL/PostGIS schema, with JWT auth and state machines
+- A FastAPI matcher that scores donor–shelter pairs and assigns them with the Hungarian algorithm
 
 `Node.js` `TypeScript` `PostgreSQL` `PostGIS` `FastAPI` · [**Repository →**](https://github.com/pajiala99/project_SE3)
 
@@ -209,9 +210,9 @@ A memory and care companion for elders with dementia in North East India, built 
 <summary><b>Ishara</b> · Indian Sign Language recognition · webcam signs to speech · team of 3</summary>
 <br>
 
-- ✋ A Transformer on MediaPipe keypoints that recognises 315 signs live and speaks them
-- 🧪 Added AI4Bharat's INCLUDE dataset (315 words in all) and compared 10 models, pretrained CNNs included: a Transformer won with 95.8% top-1 and 41% on signers it never saw
-- ▶️ Runs in your browser too: exported to ONNX, it picks the same word as the Python pipeline on 181 of 182 held-out clips
+- A Transformer on MediaPipe keypoints that recognises 315 signs live and speaks them
+- Added AI4Bharat's INCLUDE dataset (315 words in all) and compared 10 models, pretrained CNNs included: a Transformer won with 95.8% top-1 and 41% on signers it never saw
+- Runs in your browser too: exported to ONNX, it picks the same word as the Python pipeline on 181 of 182 held-out clips
 
 `PyTorch` `MediaPipe` `BiLSTM` `Transformer` `ONNX` · [**Repository →**](https://github.com/pajiala99/ishara) · [**Live demo →**](https://pajiala99.github.io/#demo-isl)
 
@@ -223,10 +224,10 @@ A memory and care companion for elders with dementia in North East India, built 
 
 Upload a fee receipt, medical bill or invoice; managed AWS services read it, check it, file it and email you. No server runs at any point.
 
-- ⚡ Event-driven: the browser uploads straight to S3, the S3 event queues in SQS, and a Lambda worker reads the bill with Textract
-- 🔁 Built to fail safely: idempotent processing, per-message retries, a dead-letter queue with alarms, daily cost caps
-- 🧾 Indian bills done right: lakh-grouped rupees, CGST + SGST, a GSTIN checksum and totals that must add up
-- 🏗️ The whole stack is code (AWS SAM); 118 tests, including an end-to-end run against an AWS emulator
+- Event-driven: the browser uploads straight to S3, the S3 event queues in SQS, and a Lambda worker reads the bill with Textract
+- Built to fail safely: idempotent processing, per-message retries, a dead-letter queue with alarms, daily cost caps
+- Indian bills done right: lakh-grouped rupees, CGST + SGST, a GSTIN checksum and totals that must add up
+- The whole stack is code (AWS SAM); 118 tests, including an end-to-end run against an AWS emulator
 
 `AWS Lambda` `S3` `SQS` `DynamoDB` `Textract` `SNS` `AWS SAM` `React` · [**Repository →**](https://github.com/pajiala99/parchi)
 
@@ -236,8 +237,8 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
 <summary><b>SlotWise</b> · academic timetable generator · graph colouring meets scheduling · team of 3</summary>
 <br>
 
-- 🧩 Clique and Hall's-theorem checks prove when no timetable can exist, before any search
-- 🔍 Backtracking meets every hard constraint, then simulated annealing improves the soft ones
+- Clique and Hall's-theorem checks prove when no timetable can exist, before any search
+- Backtracking meets every hard constraint, then simulated annealing improves the soft ones
 
 `Java` `JavaFX` `MySQL` · desktop app and browser version · [**Repository →**](https://github.com/pajiala99/academic-timetable-generator) · [**Download →**](https://github.com/pajiala99/academic-timetable-generator/releases/latest)
 

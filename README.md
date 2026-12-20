@@ -244,6 +244,18 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
 
 </details>
 
+<details>
+<summary><b>Jagah</b> · who is really using that library seat? · edge vision course project</summary>
+<br>
+
+- YOLOv8n finds people and belongings inside seat zones; a four-state timer per seat (free, in use, held, hogged) raises an alert when a bag holds a seat for too long
+- Smoothed for a slow, flickering edge detector, so one missed frame doesn't free a seat and a passer-by doesn't reset the timer
+- Built for the course's Jetson Nano pipeline; a recorded 60-second webcam run took 15.1 ms a frame, and the seat logic has 8 tests
+
+`Python` `YOLOv8` `OpenCV` `Jetson Nano` · [**Repository →**](https://github.com/pajiala99/Jagah-ELC)
+
+</details>
+
 ## Toolkit
 
 <p>

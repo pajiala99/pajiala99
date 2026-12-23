@@ -86,8 +86,8 @@ stateDiagram-v2
     state "En route" as EnRoute
     state "Resolved" as Resolved
     state "Cancelled by tourist" as Cancelled
-    [*] --> Saved: hold SOS for 1.5 s
-    Saved --> Saved: no signal, retry with backoff
+    [*] --> Saved: hold SOS for 1.5 s, say what happened, send
+    Saved --> Saved: no signal, retry every 10 s
     Saved --> Received: sent (POST /sos is idempotent)
     Saved --> Sms: still unsent after 120 s
     Sms --> Received: coded SMS

@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://pajiala99.github.io"><img src="assets/badge-portfolio.svg?v=1" alt="Portfolio: pajiala99.github.io"></a>
+  <a href="https://pajiala99.github.io"><img src="assets/badge-portfolio.svg?v=2" alt="Portfolio: pajiala99.github.io"></a>
   <a href="https://linkedin.com/in/hardik-pajiala"><img src="assets/badge-linkedin.svg?v=1" alt="LinkedIn: hardik-pajiala"></a>
   <a href="mailto:hardikpajiala@gmail.com"><img src="assets/badge-email.svg?v=1" alt="Email: hardikpajiala@gmail.com"></a>
 </p>
@@ -22,14 +22,14 @@
 
 ## whoami
 
-| | |
-|---|---|
-| **Education** | B.E. Computer Engineering, Thapar Institute of Engineering & Technology, 2024–2028 |
-| **Based in** | Patiala, India |
-| **Works on** | Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails |
-| **Try it live** | [Sign-language recognition](https://pajiala99.github.io/#demo-isl), [cricket win probability](https://pajiala99.github.io/#demo-cricket) and an [RBI recovery-call monitor](https://pajiala99.github.io/maryada/) run in your browser; [Raseed](https://raseed-dfym.onrender.com) (signed gold-exchange receipts) and [PRAMAAN](https://pramaan-bqv3.onrender.com) (job-scam checker) run on free servers that may take a minute to wake |
-| **Currently** | Open to software, data and ML internships |
-| **Reach me** | [Portfolio](https://pajiala99.github.io) · [Résumé (PDF)](https://pajiala99.github.io/assets/Hardik-Pajiala-Resume.pdf) · [LinkedIn](https://linkedin.com/in/hardik-pajiala) · [hardikpajiala@gmail.com](mailto:hardikpajiala@gmail.com) |
+<table>
+  <tr><td nowrap><b>Education</b></td><td>B.E. Computer Engineering, Thapar Institute of Engineering &amp; Technology, 2024–2028</td></tr>
+  <tr><td nowrap><b>Based in</b></td><td>Patiala, India</td></tr>
+  <tr><td nowrap><b>Works on</b></td><td>Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails</td></tr>
+  <tr><td nowrap><b>Try it live</b></td><td><a href="https://pajiala99.github.io/#demo-isl">Sign-language recognition</a>, <a href="https://pajiala99.github.io/#demo-cricket">cricket win probability</a> and an <a href="https://pajiala99.github.io/maryada/">RBI recovery-call monitor</a> run in your browser; <a href="https://raseed-dfym.onrender.com">Raseed</a> (signed gold-exchange receipts) and <a href="https://pramaan-bqv3.onrender.com">PRAMAAN</a> (job-scam checker) run on free servers that may take a minute to wake</td></tr>
+  <tr><td nowrap><b>Currently</b></td><td>Open to software, data and ML internships</td></tr>
+  <tr><td nowrap><b>Reach me</b></td><td><a href="https://pajiala99.github.io">Portfolio</a> · <a href="https://pajiala99.github.io/assets/Hardik-Pajiala-Resume.pdf">Résumé (PDF)</a> · <a href="https://linkedin.com/in/hardik-pajiala">LinkedIn</a> · <a href="mailto:hardikpajiala@gmail.com">hardikpajiala@gmail.com</a></td></tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5">

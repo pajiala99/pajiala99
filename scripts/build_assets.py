@@ -375,7 +375,7 @@ def body_timetable(t):
 def body_parchi(t):
     """A bill rides the event chain; a duplicate delivery is skipped; failures would wait in the DLQ."""
     D = 9
-    hops = [("S3", "upload"), ("SQS", "queue"), ("Lambda", "worker"), ("Textract", "OCR"), ("DynamoDB", "filed"), ("SNS", "email")]
+    hops = [("S3", "upload"), ("SQS", "queue"), ("Lambda", "worker"), ("Tesseract", "OCR"), ("DynamoDB", "filed"), ("SNS", "email")]
     w, gap, y = 74, 20, 132
     xs = [28 + i * (w + gap) for i in range(len(hops))]
     reach = lambda i: .06 + .1 * i  # when the bill reaches hop i
@@ -589,7 +589,7 @@ def cards(t):
                            f"same 4×4 scores: greedy {g:.2f} → Hungarian {h:.2f} (+{(h / g - 1) * 100:.0f}%)",
                            tag="FastAPI · PostGIS"),
         "parchi": card(t, "Parchi", "A bill read and filed on AWS, with no server running",
-                       body_parchi(t), "S3 events · SQS + DLQ · Lambda · Textract · 118 tests · infra as code",
+                       body_parchi(t), "S3 events · SQS + DLQ · Lambda · Tesseract · 118 tests · infra as code",
                        tag="AWS · serverless"),
         "maryada": card(t, "Maryada", "Every recovery call checked against the RBI's rules, live",
                         body_maryada(t), "two Prisma v3.0 streams · 31/31 breaches at 10 dB noise · 9 languages",

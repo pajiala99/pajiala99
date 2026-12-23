@@ -29,7 +29,7 @@
 | **Works on** | Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails |
 | **Try it live** | [Sign-language recognition](https://pajiala99.github.io/#demo-isl), [cricket win probability](https://pajiala99.github.io/#demo-cricket) and an [RBI recovery-call monitor](https://pajiala99.github.io/maryada/) run in your browser; [Raseed](https://raseed-dfym.onrender.com) (signed gold-exchange receipts) and [PRAMAAN](https://pramaan-bqv3.onrender.com) (job-scam checker) run on free servers that may take a minute to wake |
 | **Currently** | Open to software, data and ML internships |
-| **Reach me** | [Portfolio](https://pajiala99.github.io) · [LinkedIn](https://linkedin.com/in/hardik-pajiala) · [hardikpajiala@gmail.com](mailto:hardikpajiala@gmail.com) |
+| **Reach me** | [Portfolio](https://pajiala99.github.io) · [Résumé (PDF)](https://pajiala99.github.io/assets/Hardik-Pajiala-Resume.pdf) · [LinkedIn](https://linkedin.com/in/hardik-pajiala) · [hardikpajiala@gmail.com](mailto:hardikpajiala@gmail.com) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5">
@@ -65,7 +65,7 @@ Each card replays the idea its project is built around. Click a card to open the
 </p>
 <p align="center">
   <a href="https://github.com/pajiala99/academic-timetable-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-timetable-dark.svg?v=4"><img alt="SlotWise, a timetable generator: classes are coloured like a graph, and each colour becomes a time slot with no clashes" src="assets/card-timetable-light.svg?v=4" width="49%"></picture></a>
-  <a href="https://github.com/pajiala99/parchi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parchi-dark.svg?v=1"><img alt="Parchi: a bill travels from S3 through SQS, Lambda, Textract and DynamoDB to SNS; a duplicate delivery is skipped and failures would wait in a dead-letter queue" src="assets/card-parchi-light.svg?v=1" width="49%"></picture></a>
+  <a href="https://github.com/pajiala99/parchi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parchi-dark.svg?v=2"><img alt="Parchi: a bill travels from S3 through SQS, Lambda, Tesseract and DynamoDB to SNS; a duplicate delivery is skipped and failures would wait in a dead-letter queue" src="assets/card-parchi-light.svg?v=2" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/pajiala99/maryada"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-maryada-dark.svg?v=1"><img alt="Maryada: the agent's and the borrower's lines fill in as a call plays; a wrong amount and a threat turn red, and four RBI rules flip to broken while Timbre whispers the right amount to the agent" src="assets/card-maryada-light.svg?v=1" width="49%"></picture></a>
@@ -185,7 +185,7 @@ A memory and care companion for elders with dementia in North East India, built 
 <summary><b>Cricket Win-Probability Lakehouse</b> · 8,852 real matches, 2.03M balls</summary>
 <br>
 
-- A bronze/silver/gold Delta Lake lakehouse over 8,852 real T20 matches (2005–2026), rebuilt end to end in 3 minutes
+- A bronze/silver/gold Delta Lake lakehouse over 8,852 real T20 matches (2005–2026), rebuilt end to end in about 4 minutes
 - Exactly-once streaming ingestion and revision-safe MERGE upserts, guarded by 19 data-quality checks
 - A Spark MLlib win-probability model: 0.844 AUC and 1.3 pp calibration error on unseen 2025–26 matches, scored live
 - A what-if demo in your browser: set overs left, wickets in hand and runs needed to see the real-data model's own prediction
@@ -212,7 +212,7 @@ A memory and care companion for elders with dementia in North East India, built 
 
 - A Transformer on MediaPipe keypoints that recognises 315 signs live and speaks them
 - Added AI4Bharat's INCLUDE dataset (315 words in all) and compared 10 models, pretrained CNNs included: a Transformer won with 95.8% top-1 and 41% on signers it never saw
-- Runs in your browser too: exported to ONNX, it picks the same word as the Python pipeline on 181 of 182 held-out clips
+- Runs in your browser too: exported to ONNX, it picks the same word as the Python pipeline on all 178 clips checked end to end
 
 `PyTorch` `MediaPipe` `BiLSTM` `Transformer` `ONNX` · [**Repository →**](https://github.com/pajiala99/ishara) · [**Live demo →**](https://pajiala99.github.io/#demo-isl)
 
@@ -224,12 +224,13 @@ A memory and care companion for elders with dementia in North East India, built 
 
 Upload a fee receipt, medical bill or invoice; managed AWS services read it, check it, file it and email you. No server runs at any point.
 
-- Event-driven: the browser uploads straight to S3, the S3 event queues in SQS, and a Lambda worker reads the bill with Textract
+- Event-driven: the browser uploads straight to S3, the S3 event queues in SQS, and a Lambda worker reads the bill with Tesseract, or with Textract by changing one setting
 - Built to fail safely: idempotent processing, per-message retries, a dead-letter queue with alarms, daily cost caps
 - Indian bills done right: lakh-grouped rupees, CGST + SGST, a GSTIN checksum and totals that must add up
 - The whole stack is code (AWS SAM); 118 tests, including an end-to-end run against an AWS emulator
+- Deployed in an AWS Academy sandbox for the course evaluation, where a bill took 4.6 to 7.3 seconds; offline between lab sessions
 
-`AWS Lambda` `S3` `SQS` `DynamoDB` `Textract` `SNS` `AWS SAM` `React` · [**Repository →**](https://github.com/pajiala99/parchi)
+`AWS Lambda` `S3` `SQS` `DynamoDB` `Tesseract` `SNS` `AWS SAM` `React` · [**Repository →**](https://github.com/pajiala99/parchi)
 
 </details>
 
@@ -275,6 +276,8 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>

@@ -228,6 +228,7 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
 - Event-driven: the browser uploads straight to S3, the S3 event queues in SQS, and a Lambda worker reads the bill with Tesseract, or with Textract by changing one setting
 - Built to fail safely: idempotent processing, per-message retries, a dead-letter queue with alarms, daily cost caps
 - Indian bills done right: lakh-grouped rupees, CGST + SGST, a GSTIN checksum and totals that must add up
+- Measured on 361 real scanned receipts that no rule was tuned on: the total is right on 86% of them (47% with our first version), and on 95% of the ones it files without asking a person
 - The whole stack is code (AWS SAM); 118 tests, including an end-to-end run against an AWS emulator
 - Deployed in an AWS Academy sandbox for the course evaluation, where a bill took 4.6 to 7.3 seconds; offline between lab sessions
 

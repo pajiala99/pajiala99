@@ -174,6 +174,7 @@ A memory and care companion for elders with dementia in North East India, built 
 
 - Claude plans the investigation across 5 tools: red-flag rules, domain age, lookalike domains, careers pages and a web search for scam reports
 - The model never decides. Fixed rules over cited evidence give the verdict, and it never calls a scam on one source alone
+- Measured on real job ads kept aside until the rules were final: 5 of 5,014 genuine ones are wrongly called suspicious, none a scam
 - 68 tests, including a prompt-injection test
 - Live web app (Starlette) that streams each step; the public demo runs offline mode, 3 of the 5 checks with no Claude calls
 
@@ -241,7 +242,7 @@ Upload a fee receipt, medical bill or invoice; managed AWS services read it, che
 - Clique and Hall's-theorem checks prove when no timetable can exist, before any search
 - Backtracking meets every hard constraint, then simulated annealing improves the soft ones
 
-`Java` `JavaFX` `MySQL` · desktop app and browser version · [**Repository →**](https://github.com/pajiala99/academic-timetable-generator) · [**Download →**](https://github.com/pajiala99/academic-timetable-generator/releases/latest)
+`Java` `JavaFX` `MySQL` · one download for Windows, Linux and Mac, plus a browser version · [**Repository →**](https://github.com/pajiala99/academic-timetable-generator) · [**Download →**](https://github.com/pajiala99/academic-timetable-generator/releases/latest)
 
 </details>
 

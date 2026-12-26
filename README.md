@@ -188,7 +188,8 @@ A memory and care companion for elders with dementia in North East India, built 
 
 - A bronze/silver/gold Delta Lake lakehouse over 8,852 real T20 matches (2005–2026), rebuilt end to end in about 2.5 minutes
 - Exactly-once streaming ingestion and revision-safe MERGE upserts, guarded by 19 data-quality checks
-- An XGBoost win-probability model on Spark: 0.848 AUC and 0.6 pp calibration error on unseen 2025–26 matches, scored live
+- Held against the record books: 155 of 156 net run rates from 18 IPL seasons agree with the published tables to three decimals
+- An XGBoost win-probability model on Spark: 0.848 AUC and 0.7 pp calibration error on unseen 2025–26 matches, scored live
 - A what-if demo in your browser: set overs left, wickets in hand and runs needed to see the real-data model's own prediction
 - The demo exposed forecasts that moved the wrong way: 586 fours and sixes had cost the batting side 5 points or more. With monotone constraints, none do
 

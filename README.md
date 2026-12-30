@@ -26,7 +26,7 @@
   <tr><td nowrap><b>Education</b></td><td>B.E. Computer Engineering, Thapar Institute of Engineering &amp; Technology, 2024–2028</td></tr>
   <tr><td nowrap><b>Based in</b></td><td>Patiala, India</td></tr>
   <tr><td nowrap><b>Works on</b></td><td>Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails</td></tr>
-  <tr><td nowrap><b>Try it live</b></td><td><a href="https://pajiala99.github.io/#demo-isl">Sign-language recognition</a>, <a href="https://pajiala99.github.io/#demo-cricket">cricket win probability</a> and an <a href="https://pajiala99.github.io/maryada/">RBI recovery-call monitor</a> run in your browser; <a href="https://raseed-dfym.onrender.com">Raseed</a> (signed gold-exchange receipts) and <a href="https://pramaan-bqv3.onrender.com">PRAMAAN</a> (job-scam checker) run on free servers that may take a minute to wake</td></tr>
+  <tr><td nowrap><b>Try it live</b></td><td><a href="https://pajiala99.github.io/#demo-isl">Sign-language recognition</a>, <a href="https://pajiala99.github.io/#demo-cricket">cricket win probability</a>, an <a href="https://pajiala99.github.io/maryada/">RBI recovery-call monitor</a> and <a href="https://pajiala99.github.io/raseed/">Raseed</a> (signed gold-exchange receipts) run in your browser; <a href="https://pramaan-bqv3.onrender.com">PRAMAAN</a> (job-scam checker) runs on a free server that may take a minute to wake</td></tr>
   <tr><td nowrap><b>Currently</b></td><td>Open to software, data and ML internships</td></tr>
   <tr><td nowrap><b>Reach me</b></td><td><a href="https://pajiala99.github.io">Portfolio</a> · <a href="https://pajiala99.github.io/assets/Hardik-Pajiala-Resume.pdf">Résumé (PDF)</a> · <a href="https://linkedin.com/in/hardik-pajiala">LinkedIn</a> · <a href="mailto:hardikpajiala@gmail.com">hardikpajiala@gmail.com</a></td></tr>
 </table>
@@ -43,7 +43,7 @@
 | **First place** | **BIOS 2026 hackathon**, Thapar Institute · built [SafeTrail](https://github.com/pajiala99/BIOS-SafeTrail) in a team of four with Aniket Raj, Khushi Dangi and Gaurvit Joshi, as the top contributor · [certificate](assets/certificate-bios-2026.jpg) |
 | **Team entry** | **Smart India Hackathon**, problem statement SIH26003 (Ministry of DoNER) · built [Smriti](https://github.com/urgirlgeet/Smriti), a memory and care companion for elders with dementia |
 | **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pramaan-bqv3.onrender.com) |
-| **Finalist, top 8** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · built [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos; one of 8 teams in the final, on 27 Dec 2026 at Bangalore Palace · [live demo](https://raseed-dfym.onrender.com) |
+| **Finalist, top 8** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · built [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos; one of 8 teams in the final, on 27 Dec 2026 at Bangalore Palace · [live demo](https://pajiala99.github.io/raseed/) |
 
 <details>
 <summary><b>View the first-place certificate</b></summary>
@@ -130,9 +130,9 @@ When a family sells old gold, the weight, purity, rate and cuts are usually only
 - The printout carries a QR code and the four key figures; any phone reads the paper with the same model and names the figure that changed
 - Read-aloud in seven Indian languages, OTP confirmation, an owner's dashboard of cuts against the posted policy, and a melt match against the melted bars
 - Measured, not just demoed: 99.8% exact on 3,600 held-out synthetic displays; on printouts, no missed pen edit and no false alarm in 450 simulated checks; purity and karat right on all 39 real XRF report photos it was tried on. Real shop-scale photos are still to come
-- 260 tests and CI
+- 270 tests and CI
 
-`PyTorch` `ONNX Runtime Web` `WebCrypto (ECDSA)` `FastAPI` `SQLite` `PWA` · [**Repository →**](https://github.com/pajiala99/raseed) · [**Live demo →**](https://raseed-dfym.onrender.com)
+`PyTorch` `ONNX Runtime Web` `WebCrypto (ECDSA)` `FastAPI` `SQLite` `PWA` · [**Repository →**](https://github.com/pajiala99/raseed) · [**Live demo →**](https://pajiala99.github.io/raseed/)
 
 </details>
 

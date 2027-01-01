@@ -26,7 +26,7 @@
   <tr><td nowrap><b>Education</b></td><td>B.E. Computer Engineering, Thapar Institute of Engineering &amp; Technology, 2024–2028</td></tr>
   <tr><td nowrap><b>Based in</b></td><td>Patiala, India</td></tr>
   <tr><td nowrap><b>Works on</b></td><td>Backend APIs · data pipelines on Spark and Delta Lake · ML models · AI agents with guardrails</td></tr>
-  <tr><td nowrap><b>Try it live</b></td><td><a href="https://pajiala99.github.io/#demo-isl">Sign-language recognition</a>, <a href="https://pajiala99.github.io/#demo-cricket">cricket win probability</a>, an <a href="https://pajiala99.github.io/maryada/">RBI recovery-call monitor</a> and <a href="https://pajiala99.github.io/raseed/">Raseed</a> (signed gold-exchange receipts) run in your browser; <a href="https://pramaan-bqv3.onrender.com">PRAMAAN</a> (job-scam checker) runs on a free server that may take a minute to wake</td></tr>
+  <tr><td nowrap><b>Try it live</b></td><td><a href="https://pajiala99.github.io/#demo-isl">Sign-language recognition</a>, <a href="https://pajiala99.github.io/#demo-cricket">cricket win probability</a>, an <a href="https://pajiala99.github.io/maryada/">RBI recovery-call monitor</a>, <a href="https://pajiala99.github.io/raseed/">Raseed</a> (signed gold-exchange receipts) and <a href="https://pajiala99.github.io/pramaan/">PRAMAAN</a> (job-scam checker) all run in your browser</td></tr>
   <tr><td nowrap><b>Currently</b></td><td>Open to software, data and ML internships</td></tr>
   <tr><td nowrap><b>Reach me</b></td><td><a href="https://pajiala99.github.io">Portfolio</a> · <a href="https://pajiala99.github.io/assets/Hardik-Pajiala-Resume.pdf">Résumé (PDF)</a> · <a href="https://linkedin.com/in/hardik-pajiala">LinkedIn</a> · <a href="mailto:hardikpajiala@gmail.com">hardikpajiala@gmail.com</a></td></tr>
 </table>
@@ -42,7 +42,7 @@
 |---|---|
 | **First place** | **BIOS 2026 hackathon**, Thapar Institute · built [SafeTrail](https://github.com/pajiala99/BIOS-SafeTrail) in a team of four with Aniket Raj, Khushi Dangi and Gaurvit Joshi, as the top contributor · [certificate](assets/certificate-bios-2026.jpg) |
 | **Team entry** | **Smart India Hackathon**, problem statement SIH26003 (Ministry of DoNER) · built [Smriti](https://github.com/urgirlgeet/Smriti), a memory and care companion for elders with dementia |
-| **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pramaan-bqv3.onrender.com) |
+| **Agents track** | **Homingo Hack Days 2026** · built [PRAMAAN](https://github.com/pajiala99/pramaan) with Team Lightfos, an AI agent that investigates recruitment scams · [live app](https://pajiala99.github.io/pramaan/) |
 | **Finalist, top 8** | **Tech4Bharat 2026** (GAVS), Jeweltech theme · built [Raseed](https://github.com/pajiala99/raseed) with Team Lightfos; one of 8 teams in the final, on 27 Dec 2026 at Bangalore Palace · [live demo](https://pajiala99.github.io/raseed/) |
 
 <details>
@@ -178,7 +178,7 @@ A memory and care companion for elders with dementia in North East India, built 
 - 68 tests, including a prompt-injection test
 - Live web app (Starlette) that streams each step; the public demo runs offline mode, 3 of the 5 checks with no Claude calls
 
-`Python` `Claude API` `Tool use` `Starlette` · [**Repository →**](https://github.com/pajiala99/pramaan) · [**Live app →**](https://pramaan-bqv3.onrender.com) · [**Pitch deck →**](https://github.com/pajiala99/pramaan/blob/main/docs/PRAMAAN-pitch.pdf)
+`Python` `Claude API` `Tool use` `Starlette` · [**Repository →**](https://github.com/pajiala99/pramaan) · [**Live app →**](https://pajiala99.github.io/pramaan/) · [**Pitch deck →**](https://github.com/pajiala99/pramaan/blob/main/docs/PRAMAAN-pitch.pdf)
 
 </details>
 
